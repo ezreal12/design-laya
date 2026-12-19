@@ -1,0 +1,68 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+
+# Node
+node_modules/
+.npm/
+.yarn/
+
+# Build outputs
+dist/
+build/
+*.log
+
+# Local environment
+.env
+.env.local
+*.local
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+
+# OS metadata
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Large model files (if accidentally committed)
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.pth
+*.onnx
+*.tflite
+
+# Research backups (not for repo)
+research-backup/
+runs/
+*.jsonl
+.opencode/state/
+
+# Korean test directories
+__pycache__/
+.pytest_cache/
+
+# Editor files
+*.code-workspace
+.vscode-test/
